@@ -66,8 +66,6 @@ The project uses the Google Stock Price dataset containing the following feature
 
 Evaluation Metrics
 
-| Metric | Value |
-|---------|--------|
 MAE : 29.967752635002142
 RMSE: 31.70248140311097
 
