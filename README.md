@@ -67,6 +67,7 @@ The project uses the Google Stock Price dataset containing the following feature
 Evaluation Metrics
 
 MAE : 29.967752635002142
+
 RMSE: 31.70248140311097
 
 The model successfully captures the overall trend of Google's stock price while using historical market information.
