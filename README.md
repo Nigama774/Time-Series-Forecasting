@@ -68,7 +68,7 @@ Evaluation Metrics
 
 | Metric | Value |
 |---------|--------|
-| MAE | 19.37 |
-| RMSE | 20.81 |
+MAE : 29.967752635002142
+RMSE: 31.70248140311097
 
 The model successfully captures the overall trend of Google's stock price while using historical market information.
